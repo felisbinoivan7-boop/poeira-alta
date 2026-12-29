@@ -19,7 +19,7 @@ button{height:64px;border:2px solid #f0c56f;border-radius:50%;background:radial-
 #capa-poeira button{width:min(260px,85vw);height:52px;border-radius:10px;background:#1b120c;color:#ffdc64;font:bold 22px Georgia,serif;cursor:pointer;}
 #capa-poeira button:focus-visible{outline:3px solid white;outline-offset:3px}
 #capa-poeira[hidden]{display:none}
-</style></head><body><div id="capa-poeira"><button type="button" id="entrar-poeira">ENTRAR NO JOGO</button></div>
+</style><style id="poeira-animacao">#capa-poeira{background-size:100% 100%;animation:poeiraZoom 12s ease-in-out infinite alternate;overflow:hidden}#capa-poeira button{animation:poeiraBrilho 2.8s ease-in-out infinite;z-index:1}@keyframes poeiraZoom{from{background-size:100% 100%;filter:brightness(1)}to{background-size:110% 110%;filter:brightness(1.08)}}@keyframes poeiraBrilho{0%,100%{box-shadow:0 0 8px #ffb52b66}50%{box-shadow:0 0 24px #ffd45dcc}}@media(prefers-reduced-motion:reduce){#capa-poeira,#capa-poeira button{animation:none}}</style></head><body><div id="capa-poeira"><button type="button" id="entrar-poeira">ENTRAR NO JOGO</button></div>
 <script>document.getElementById('entrar-poeira').addEventListener('click',function(){document.getElementById('capa-poeira').hidden=true;});</script><div id="h"></div><div id="c"></div><div id="j"></div><div id="b"></div><div id="dp"></div><button id="x">☰</button><div id="m"><h1>Poeira Alta</h1>Escolha seu personagem<div id="her"></div>Gráficos<div id="gq"></div></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
